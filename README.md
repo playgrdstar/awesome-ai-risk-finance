@@ -17,6 +17,7 @@ For plain-English explainers, see the [guide to the AIRG](https://quaintitative.
 - [Industry and consortium frameworks](#industry-and-consortium-frameworks)
 - [Model risk management foundations](#model-risk-management-foundations)
 - [Tools and open source](#tools-and-open-source)
+- [AI engineering and secure development](#ai-engineering-and-secure-development)
 - [Research, reports, and reading](#research-reports-and-reading)
 
 ## Financial regulators and supervisory guidance
@@ -297,6 +298,17 @@ Open source unless marked commercial. A few canonical references are flagged whe
 - [AI Incident Database (Responsible AI Collaborative)](https://incidentdatabase.ai/) - Searchable index of real-world AI harms and near-harms, a source of loss scenarios and precedent for operational-risk and model-risk analysis.
 - [AI Vulnerability Database / AVID (AVID)](https://avidml.org/) - Open knowledge base of failure modes for general-purpose AI systems with reproducible evidence and a taxonomy library, supporting structured GenAI vulnerability tracking.
 - [MITRE ATLAS (MITRE)](https://atlas.mitre.org/) - An ATT&CK-style knowledge base of real-world tactics and techniques against ML systems, useful for threat modelling AI in financial infrastructure.
+
+## AI engineering and secure development
+
+Guidance for building AI systems securely and for using AI to build software. As financial firms develop AI in-house and adopt AI coding assistants, the security and quality of that work becomes a model-risk and operational-risk concern.
+
+- [Guidelines for Secure AI System Development (NCSC and CISA, 2023)](https://www.ncsc.gov.uk/collection/guidelines-secure-ai-system-development) - Joint guidance from the UK NCSC, CISA and more than 20 agencies on building AI systems securely across design, development, deployment and operation.
+- [Deploying AI Systems Securely (NSA, CISA and partners, 2024)](https://www.cisa.gov/news-events/alerts/2024/04/15/joint-guidance-deploying-ai-systems-securely) - Joint information sheet with best practices for deploying and operating externally developed AI systems in secure, resilient environments.
+- [SP 800-218A, Secure Software Development Practices for Generative AI and Dual-Use Foundation Models (NIST, 2024)](https://csrc.nist.gov/pubs/sp/800/218/a/final) - A community profile that extends the Secure Software Development Framework with practices specific to developing and acquiring AI models.
+- [AI Exchange (OWASP)](https://owaspai.org/) - A large, continuously updated body of practical guidance on securing AI systems, with threats, controls and references that feed into ISO/IEC and EU AI Act standards.
+- [Secure AI Framework / SAIF (Google, 2023)](https://saif.google/) - An industry framework for securing AI systems across the lifecycle, with a risk self-assessment that firms can apply to their own AI deployments.
+- [AI Driven Development Practical Guidebook (Japan Digital Agency, 2026)](https://www.digital.go.jp/en/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79) - Government guidance (DS-930) on using AI to develop information systems, with rules, reference examples and checklists for quality and security.
 
 ## Research, reports, and reading
 
